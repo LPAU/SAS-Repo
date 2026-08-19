@@ -1,0 +1,9 @@
+                                  MD Bighorn property-type / well-status format check
+
+  Obs   LpauID                 AccGroup      Fluid       Mode
+    1  7831101  PIPELINES                CRUDE OIL  FLOWING
+    2  7831102  WELLS                    GAS        ABANDONED
+    3  7831103  Electrical Transmission  OIL        PUMPING
+    4  7831104  FIBER OPTICS             UNKNOWN    UNKNOWN
+    5  7831105  UNKNOWN                  UNKNOWN    UNKNOWN
+

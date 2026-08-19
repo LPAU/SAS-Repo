@@ -1,0 +1,18 @@
+                    MD Bighorn latest-vintage assessment run per property type (AmId1 -> VintageAm1)
+
+  Obs  AM_PT_ID  PV_SEQUENCE_ORDER  AM_ASMNT_RUN_STATUS  AM_ID  AM_PV_ID  TaxJurid  AsmntJurID
+    1       101               1899  TRIAL                 5002      9002       382         382
+    2       101               1000  DECLARED              5000      9000       382         382
+    3       102               2899  TRIAL                 5010      9010       382           0
+    4       102               1899  DECLARED              5009      9009       382         400
+    5       103               1899  DECLARED              5020      9020       500           .
+
+                                    MD Bighorn AsmntJurID fallback-to-TaxJurid check
+
+  Obs  AM_PT_ID  PV_SEQUENCE_ORDER  AM_ASMNT_RUN_STATUS  AM_ID  AM_PV_ID  TaxJurid  AsmntJurID
+    1       101               1899  TRIAL                 5002      9002       382         382
+    2       101               1000  DECLARED              5000      9000       382         382
+    3       102               2899  TRIAL                 5010      9010       382         382
+    4       102               1899  DECLARED              5009      9009       382         400
+    5       103               1899  DECLARED              5020      9020       500         500
+

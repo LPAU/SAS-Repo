@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_property_ptcode",
+  "source_file": "MD_Bighorn_382.sas",
+  "source_blob_sha": "76e695c7968bd79e388c7ca5a1bf77d5d62659a5",
+  "source_commit": "7e164922c2ac9eb6931acbd84e60ba42ed2f4321",
+  "notes": "%MACRO Property copied verbatim from lines 218-227 (the &pt property-type-code dispatch used later to filter ALPAS.ALGV_CT_PROP_TYPES). The macro itself has no database dependency, only needs &ptcode set via %let, so no data substitution was needed here - just supplying the run-time parameters (&asmntyear1, &vintage1, &ptcode) the top of the original program defines. Called twice to exercise both the ALL branch and a specific-ptcode (WL) branch."
+}

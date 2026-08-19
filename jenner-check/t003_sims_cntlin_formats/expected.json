@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T01:40:00Z",
+  "_captured_run_id": "r_6139c714eb204b9993cf13efbdf35f1a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table SIMSJoin created.",
+    "NOTE: CNTLIN: Loaded 4 format entries from EUBName",
+    "NOTE: CNTLIN: Loaded 5 format entries from SIMSname",
+    "NOTE: CNTLIN: Loaded 5 format entries from SIMtype",
+    "NOTE: Wrote stkhldr_lookup (4 rows, 3 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

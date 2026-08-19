@@ -1,0 +1,8 @@
+                                         MD Bighorn SIMS CNTLIN format lookups
+
+  Obs  StkhldrID              StkhldrName  StkhldrType
+    1       1001  TransAlta Pipelines Ltd  COMP
+    2       1002  Bighorn Resources Inc    COMP
+    3       1003  AltaLink Electrical Co   UTIL
+    4       9999  Unknown                  9999
+

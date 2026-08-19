@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_acc_group_formats",
+  "source_file": "MD_Bighorn_382.sas",
+  "source_blob_sha": "76e695c7968bd79e388c7ca5a1bf77d5d62659a5",
+  "source_commit": "7e164922c2ac9eb6931acbd84e60ba42ed2f4321",
+  "notes": "PROC FORMAT blocks copied verbatim from lines 138-216 of the source program (property-type ACC group description/unit lookups and well-status fluid/mode code lookups); these are self-contained (no ALPAS Oracle dependency) so no substitution was needed for the formats themselves. Added a small mock property dataset shaped like the LpauID/Acc/WELL_STATUS_FLUID/WELL_STATUS_MODE columns the original SrOtPropAsmnt/WlPropAsmnt SQL steps select, then PROC PRINT with the formats applied to exercise real lookup behavior including the OTHER=UNKNOWN fallback."
+}

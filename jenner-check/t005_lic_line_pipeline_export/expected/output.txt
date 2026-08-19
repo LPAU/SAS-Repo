@@ -1,0 +1,6 @@
+                              MD Bighorn pipeline (PL) records with composite Lic_Line key
+
+  Obs   LpauID    AsseName  EUB_LICENSE_NO  EUB_LINE_NO         Lic_Line
+    1  7831201  TransAlta   012345                    3  12345x3x382x382
+    2  7831202  BighornRes  012346                    1  12346x1x382x382
+

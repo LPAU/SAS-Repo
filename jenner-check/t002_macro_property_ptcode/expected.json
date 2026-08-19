@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T01:35:00Z",
+  "_captured_run_id": "r_c8a83a4ad982430a98f9a3585e355e02",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Ptcode was ALL: 2015 ALL ALL 'WL','PL','GDP','CBL','TEL','ELE','EPG'",
+    "Ptcode WAS NOT ALL: 2015 ALL WL 'WL'",
+    "NOTE-CHECK: pt resolved to 'WL' for ptcode=WL"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

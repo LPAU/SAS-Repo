@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_lic_line_pipeline_export",
+  "source_file": "MD_Bighorn_382.sas",
+  "source_blob_sha": "76e695c7968bd79e388c7ca5a1bf77d5d62659a5",
+  "source_commit": "7e164922c2ac9eb6931acbd84e60ba42ed2f4321",
+  "notes": "DATA-step filter chain, KEEP= dataset option, and the Lic_Line composite-key expression (catx()+input(...,best12.)) copied verbatim from lines 932-948 - the pipeline (PL) branch of the tax-jurisdiction-382 closing-balance export. ClosingBal2 (normally built from ALPAS.* joins earlier in the program) is replaced with a small mock table carrying the exact columns the &TJ.PL1 KEEP= list selects, including one record for a different tax jurisdiction (500) and one with InvNalFlag='I' so both DATA-step filters (TaxJurid=382, InvNalFlag='A') have something real to exclude. The hardcoded 'C:\\_LOCALdata\\ALL_Chetan\\GIS_Job\\MD-Bighorn-2017\\Alpasfile\\pl\\' Windows GIS-share export path was swapped for a relative ./output/ path - the substitution this bundle needed, since that share only exists on the author's machine - everything else in the PROC EXPORT step (dbms=csv replace) is unchanged."
+}
