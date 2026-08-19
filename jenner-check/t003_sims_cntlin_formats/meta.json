@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sims_cntlin_formats",
+  "source_file": "MD_Bighorn_382.sas",
+  "source_blob_sha": "76e695c7968bd79e388c7ca5a1bf77d5d62659a5",
+  "source_commit": "7e164922c2ac9eb6931acbd84e60ba42ed2f4321",
+  "notes": "PROC SQL CREATE TABLE / INSERT INTO / PROC FORMAT CNTLIN= logic copied verbatim from lines 32-91 and 116-120 (the SIMS-stakeholder-to-format-control-table pipeline: SIMSJoin -> EUBname/SIMScode/SIMSname/SIMtype -> CNTLIN). The three ALPAS Oracle source views (ALGV_SIMS_STKHLDR_COMPCODE, ALGV_SIMS_STKHLDR, ALGV_SIMS_CURRENTSTKHLDR) were replaced with small mock DATA-step tables carrying the exact columns the original SELECT reads (COMP_CODE, STKHLDR_ID, STKHLDR_NAME, STKHLDR_TYPE_CODE) - substitution for the unavailable Oracle ALPAS libname. Added a small PROC PRINT exercising put(id, SIMSname.) / put(id, SIMtype.) the same way the later SrOtPropAsmnt/WlPropAsmnt SQL steps use these CNTLIN-built formats, including the 'Unknown' catch-all row for an unmatched stakeholder id."
+}

@@ -1,0 +1,40 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ClosingBal2
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote ClosingBal2 (4 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA PL_MD_Bighorn
+
+
+NOTE: Read 4 rows from ClosingBal2.
+NOTE: Wrote PL_MD_Bighorn (3 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MD_BighornPL
+
+
+NOTE: Read 3 rows from PL_MD_Bighorn.
+NOTE: Wrote MD_BighornPL (2 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MD_BighornPL1
+
+
+NOTE: Read 2 rows from MD_BighornPL.
+NOTE: Wrote MD_BighornPL1 (2 rows, 31 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=MD_BighornPL1
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables
+NOTE: PROC EXPORT data=MD_BighornPL1 outfile=./output/MD_BighornPipeline.csv
+
+NOTE: Exported 2 rows to ./output/MD_BighornPipeline.csv.

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T02:00:00Z",
+  "_captured_run_id": "r_a7a7281d3ce0435db4ef4ce64a69b715",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote PL_MD_Bighorn (3 rows, 30 columns).",
+    "NOTE: Wrote MD_BighornPL (2 rows, 30 columns).",
+    "NOTE: Wrote MD_BighornPL1 (2 rows, 31 columns).",
+    "NOTE: Exported 2 rows to ./output/MD_BighornPipeline.csv."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

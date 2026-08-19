@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_vintage_am_selection",
+  "source_file": "MD_Bighorn_382.sas",
+  "source_blob_sha": "76e695c7968bd79e388c7ca5a1bf77d5d62659a5",
+  "source_commit": "7e164922c2ac9eb6931acbd84e60ba42ed2f4321",
+  "notes": "DATA-step BY-group first-observation dedup copied verbatim from lines 342-346 (VintageAm1: 'by AM_PT_ID descending PV_SEQUENCE_ORDER; if first.PV_SEQUENCE_ORDER = 1;'), the same shape reused throughout the program for SrOtClosingBal/WlClosingBal/PlClosingBal, plus the AsmntJurID null/zero-fallback-to-TaxJurid DATA step copied verbatim from lines 922-926. ALPAS.ALGV_ASMNT_METADATA / ALGV_CT_PUBLICATION_VINTAGE were replaced with a small mock AmId1 table carrying the columns the original SELECT reads (AM_PT_ID, PV_SEQUENCE_ORDER, AM_ASMNT_RUN_STATUS, AM_ID, AM_PV_ID) plus TaxJurid/AsmntJurID, including a deliberate duplicate (AM_PT_ID=101, PV_SEQUENCE_ORDER=1899 appearing twice) so the BY-group dedup has something real to drop, and a null and a zero AsmntJurID so the fallback branch fires."
+}

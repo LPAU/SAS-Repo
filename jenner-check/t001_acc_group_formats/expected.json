@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T01:30:00Z",
+  "_captured_run_id": "r_abff04e0170f41e786d77ebaf45ee821",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $ACC_GROUP_DESC defined (13 ranges).",
+    "NOTE: FORMAT $ACC_GROUP_UNIT defined (13 ranges).",
+    "NOTE: FORMAT $WS_Fluid_Desc defined (23 ranges).",
+    "NOTE: FORMAT $WS_Mode_Desc defined (15 ranges).",
+    "NOTE: Wrote mock_properties (5 rows, 4 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
